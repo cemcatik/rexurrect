@@ -3,6 +3,6 @@
 # Dependabot proposes each bump as its own pull request. The minimum supported
 # version is `rust-version` in Cargo.toml, which CI checks separately.
 [toolchain]
-channel = "1.100.0"
+channel = "1.100.1"
 components = ["rustfmt", "clippy"]
 profile = "minimal"
